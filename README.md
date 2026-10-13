@@ -1,11 +1,33 @@
 # Release Notes
 
+_13. oktober 2026_
+
+🚀 **Oppdatert funksjonalitet på §13!**
+
+Vi har jobbet med enklere funksjonalitet for §13. Vi har bare lagt til ny funksjonalitet, og har ikke tatt bort/endret noe. Vi håper dette kan gjøre arbeidsdagen for §13-avdelingen enklere!
+
+- Kunne opprette særskilttilsyn fra søk og Mine brannobjektet (hele objektet). 
+- Sende ut brev om registrering og avregistrering av særskiltobjekt
+- Kunne sette attributter på brannobjekt i søk
+- Oppdatert visning på brannobjekt
+- Se alle eiere/virksomheter uten å huke av bygning
+- Enklere å legge til virksomheter på brannobjekt
+- Enklere å legge til kontakt fra overordnet objekt eller selskapskontakt
+  
+
+Se brukerbeskrivelse på endringene [her](https://cubitas.freshdesk.com/a/solutions/articles/44002864938)
+
+
+--------
+
 _7. oktober 2026_
 
 **Sende brev til utenlandske adresser via SvarUT**
 
 For brukerne våre som bruker SvarUT, så har det vært problematisk å sende brev til utenlandske adresser. 
 Dette har vi nå løst, ved at man kan velge hvilket land dokumentmottakeren tilhører inne på tilsynet. Når man er i redigeringsmodus velger man enkelt og greit bare landet det skal sendes til, så sendes det.
+
+--------
 
 _29. september 2026_
 
