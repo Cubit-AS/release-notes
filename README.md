@@ -1,5 +1,15 @@
 # Release Notes
 
+_4. november 2026_
+
+🚀 **Nye saksinnstillinger er på vei for alle!**
+
+Vi ruller ut nye saksinnstillinger i dag og ut uken for samtlige av våre brukere. Det er allerede en del kunder over på de nye saksinnstillingene, så er du en av dem kan du se bort fra denne meldingen. 
+
+Målet med endringen er mer fleksibilitet, slik at dere kan tilpasse saksinnstillingene bedre til hvordan dere faktisk jobber. Endringen skal kun bidra positivt i hverdagen din. Du vil se en endring i selve saksinnstillingene, men utenom det er det ikke så mye som endrer seg, med mindre du selv ønsker å legge noe nytt inn der.
+
+Les mer i brukerbeskrivelsen [her](https://cubitas.freshdesk.com/a/solutions/articles/44002699883)
+
 _13. oktober 2026_
 
 🚀 **Oppdatert funksjonalitet på §13!**
