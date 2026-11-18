@@ -1,5 +1,7 @@
 # Release Notes
 
+<!-- Ny release? Oppdater også latest.json (date, title, url) i samme commit. Den vises som "Nytt i Cubit" på dashbordet. -->
+
 _4. november 2026_
 
 🚀 **Nye saksinnstillinger er på vei for alle!**

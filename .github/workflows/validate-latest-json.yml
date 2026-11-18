@@ -1,0 +1,30 @@
+name: Validate latest.json
+
+# latest.json drives the "Nytt i Cubit" line on the Cubit dashboard.
+# The dashboard hides the line when the file is broken, so fail loudly here instead.
+on:
+  push:
+    paths: [latest.json]
+  pull_request:
+    paths: [latest.json]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check fields
+        run: |
+          node -e '
+            const fail = (msg) => { console.error("::error file=latest.json::" + msg); process.exit(1) }
+            let data
+            try { data = JSON.parse(require("fs").readFileSync("latest.json", "utf8")) }
+            catch (e) { fail("Not valid JSON: " + e.message) }
+            const { date, title, url } = data
+            if (typeof date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(date) || isNaN(Date.parse(date)))
+              fail("date must be YYYY-MM-DD, e.g. 2026-11-04")
+            if (typeof title !== "string" || !title.trim()) fail("title is required")
+            if (title.length > 120) fail("title is " + title.length + " characters; keep it under 120")
+            if (url !== undefined && !/^https:\/\//.test(url)) fail("url must start with https://")
+            console.log("OK:", date, "-", title)
+          '
