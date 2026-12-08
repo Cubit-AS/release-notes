@@ -2,6 +2,21 @@
 
 <!-- Ny release? Oppdater også latest.json (date, title, url) i samme commit. Den vises som "Nytt i Cubit" på dashbordet. -->
 
+_8. desember 2026_
+
+**🔥Oppdateringer på Planlagte aktiviteter**
+
+Vi har fått inn ny funksjonalitet på Planlagte aktiviteter-siden!
+
+Dere har nå mulighet til å 
+* sette planlagte aktiviteter tilbake til ikke-planlagte
+* overføre andres aktiviteter til deg
+* annullere aktiviteter som ikke er planlagt
+  
+Siden det er sjekkbokser, har du mulighet til å markere flere om gangen.
+
+--------
+
 _4. november 2026_
 
 🚀 **Nye saksinnstillinger er på vei for alle!**
@@ -12,9 +27,11 @@ Målet med endringen er mer fleksibilitet, slik at dere kan tilpasse saksinnstil
 
 Les mer i brukerbeskrivelsen [her](https://cubitas.freshdesk.com/a/solutions/articles/44002699883)
 
+--------
+
 _13. oktober 2026_
 
-🚀 **Oppdatert funksjonalitet på §13!**
+🚀🔥 **Oppdatert funksjonalitet på §13!**
 
 Vi har jobbet med enklere funksjonalitet for §13. Vi har bare lagt til ny funksjonalitet, og har ikke tatt bort/endret noe. Vi håper dette kan gjøre arbeidsdagen for §13-avdelingen enklere!
 
