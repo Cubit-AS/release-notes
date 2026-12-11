@@ -2,6 +2,17 @@
 
 <!-- Ny release? Oppdater også latest.json (date, title, url) i samme commit. Den vises som "Nytt i Cubit" på dashbordet. -->
 
+_11. desember 2026_
+
+**Ny sidemannskontroll**
+
+Vi har nå lagt ut ny sidemannskontroll for alle våre kunder som er på nye saksinnstillinger!
+
+Brukerbeskrivelse finnes under her
+
+[Brukerbeskrivelse av sidemannskontroll](https://cubitas.freshdesk.com/nb-NO/support/solutions/articles/44002502792-saksgang-utføre-sidemannskontroll)
+
+
 _8. desember 2026_
 
 **🔥Oppdateringer på Planlagte aktiviteter**
