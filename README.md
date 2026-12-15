@@ -12,6 +12,7 @@ Brukerbeskrivelse finnes under her
 
 [Brukerbeskrivelse av sidemannskontroll](https://cubitas.freshdesk.com/nb-NO/support/solutions/articles/44002502792-saksgang-utføre-sidemannskontroll)
 
+--------
 
 _8. desember 2026_
 
