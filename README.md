@@ -3,7 +3,8 @@
 <!-- Ny release? Oppdater også latest.json (date, title, url) i samme commit. Den vises som "Nytt i Cubit" på dashbordet. -->
 
 _16. desember 2026_
-**Offline**
+
+🚀 **Offline**
 
 Vi har nå laget funksjonalitet for å gjennomføre tilsyn offline. Dette fungerer slik at tilsynene man har planlagt den dagen, vil synkroniseres inn på dashboardet under “Offline tilsyn”. Den fungerer som en kalender, og man kan starte tilsyn offline derfra. Dette, sammen med “Offlinetilsyn klar for synk” er de eneste menyelementene man får opp dersom man er offline.
 
